@@ -226,6 +226,31 @@
 
             </LinearLayout>
 
+            <!-- GitHub Repository -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GitHub Repository"
+                android:textColor="#17213B"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:layout_marginTop="30dp" />
+
+            <TextView
+                android:id="@+id/tvGithubLink"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View SplitMate on GitHub ↗"
+                android:textColor="#2457FF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:padding="18dp"
+                android:background="#FFFFFF"
+                android:layout_marginTop="14dp"
+                android:clickable="true"
+                android:focusable="true" />
+
             <!-- Copyright -->
 
             <TextView

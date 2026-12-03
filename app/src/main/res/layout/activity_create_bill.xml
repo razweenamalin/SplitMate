@@ -47,6 +47,8 @@
             android:inputType="textCapSentences"
             android:padding="12dp"
             android:background="#FFFFFF"
+            android:textColor="#17213B"
+            android:textColorHint="#B0B5C0"
             android:layout_marginTop="8dp"
             android:layout_marginBottom="20dp" />
 
@@ -67,6 +69,8 @@
             android:inputType="numberDecimal"
             android:padding="12dp"
             android:background="#FFFFFF"
+            android:textColor="#17213B"
+            android:textColorHint="#B0B5C0"
             android:layout_marginTop="8dp"
             android:layout_marginBottom="20dp" />
 
@@ -87,6 +91,8 @@
             android:inputType="number"
             android:padding="12dp"
             android:background="#FFFFFF"
+            android:textColor="#17213B"
+            android:textColorHint="#B0B5C0"
             android:layout_marginTop="8dp"
             android:layout_marginBottom="20dp" />
 
@@ -137,7 +143,7 @@
             android:layout_marginBottom="8dp"
             android:visibility="gone" />
 
-        <!-- Custom Split Amount -->
+        <!-- Custom Split Amount Label -->
         <TextView
             android:id="@+id/tvCustomAmountLabel"
             android:layout_width="match_parent"
@@ -148,6 +154,7 @@
             android:textColor="#17213B"
             android:visibility="gone" />
 
+        <!-- Custom Split Amount -->
         <EditText
             android:id="@+id/etCustomAmounts"
             android:layout_width="match_parent"
@@ -156,6 +163,8 @@
             android:inputType="text"
             android:padding="12dp"
             android:background="#FFFFFF"
+            android:textColor="#17213B"
+            android:textColorHint="#B0B5C0"
             android:layout_marginTop="8dp"
             android:layout_marginBottom="20dp"
             android:visibility="gone" />
@@ -212,5 +221,6 @@
     </LinearLayout>
 
 </ScrollView>
+
 
 
