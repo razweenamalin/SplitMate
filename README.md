@@ -1,4 +1,3 @@
-
 # SplitMate
 
 SplitMate is an Android application designed to help users split group expenses easily and accurately.
@@ -19,6 +18,23 @@ SplitMate is an Android application designed to help users split group expenses 
 - XML
 - SharedPreferences
 - Android Intent
+
+## Application Screenshots
+
+### Home Screen
+![Home Screen](home.jpg)
+
+### Create New Bill
+![Create New Bill](create-bill.jpg)
+
+### Calculation Result
+![Calculation Result](calculation-result.jpg)
+
+### Bill History
+![Bill History](bill-history.jpg)
+
+### About
+![About](about.jpg)
 
 ## Developer Information
 
