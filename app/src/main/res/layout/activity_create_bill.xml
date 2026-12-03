@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create New Bill"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#17213B"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Helpful Instruction -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter your bill details and choose how you want to split the expenses."
+            android:textSize="14sp"
+            android:textColor="#737B8C"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Bill Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Title"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#17213B" />
+
+        <EditText
+            android:id="@+id/etBillTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g. Dinner with friends"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Total Amount -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Amount (RM)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#17213B" />
+
+        <EditText
+            android:id="@+id/etBillAmount"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g. 100.00"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Number of Participants -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Number of People"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#17213B" />
+
+        <EditText
+            android:id="@+id/etParticipants"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g. 4"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Split Method -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Split Method"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#17213B" />
+
+        <RadioGroup
+            android:id="@+id/rgSplitMethod"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbEqualSplit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Equal Split"
+                android:textColor="#17213B"
+                android:checked="true"
+                android:padding="8dp" />
+
+            <RadioButton
+                android:id="@+id/rbCustomSplit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Custom Split"
+                android:textColor="#17213B"
+                android:padding="8dp" />
+
+        </RadioGroup>
+
+        <!-- Custom Split Instruction -->
+        <TextView
+            android:id="@+id/tvCustomInstruction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter one amount for each person, separated by commas. The amounts must equal the total bill. Example: 50, 30, 20."
+            android:textSize="13sp"
+            android:textColor="#737B8C"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone" />
+
+        <!-- Custom Split Amount -->
+        <TextView
+            android:id="@+id/tvCustomAmountLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Individual Amounts (RM)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#17213B"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/etCustomAmounts"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g. 50, 30, 20"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"
+            android:visibility="gone" />
+
+        <!-- Calculate & Save Button -->
+        <Button
+            android:id="@+id/btnSaveBill"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Calculate &amp; Save Bill"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2457FF" />
+
+        <!-- Calculation Result -->
+        <TextView
+            android:id="@+id/tvCalculationResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:textColor="#17213B"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone" />
+
+        <!-- Share Bill Button -->
+        <Button
+            android:id="@+id/btnShareBill"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Share Bill"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2457FF"
+            android:backgroundTint="#FFFFFF"
+            android:layout_marginTop="12dp" />
+
+        <!-- Cancel Button -->
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Cancel"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#FFEBD7"
+            android:textColor="#17213B" />
+
+    </LinearLayout>
+
+</ScrollView>
+
+
