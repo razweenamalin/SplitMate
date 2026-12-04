@@ -117,4 +117,3 @@ A detailed testing table containing test inputs, expected outputs, actual output
 ## 14. Copyright
 
 © 2026 SplitMate. All rights reserved.
-
